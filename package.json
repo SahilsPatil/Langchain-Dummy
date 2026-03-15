@@ -1,0 +1,26 @@
+{
+  "name": "langchain-dummy",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SahilsPatil/Langchain-Dummy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SahilsPatil/Langchain-Dummy/issues"
+  },
+  "homepage": "https://github.com/SahilsPatil/Langchain-Dummy#readme",
+  "dependencies": {
+    "@langchain/core": "^1.1.32",
+    "@langchain/langgraph": "^1.2.2"
+  }
+}
